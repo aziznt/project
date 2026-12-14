@@ -18,3 +18,4 @@ min_food = min(foods_dict, key=foods_dict.get)
 
 print(max_food)
 print(min_food)
+print("Salom Git")
